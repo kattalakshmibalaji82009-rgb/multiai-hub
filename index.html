@@ -9,16 +9,50 @@
 </head>
 <body>
 
-    <header>
+    <header class="topbar">
         <h1>MultiAI Hub</h1>
-        <p>One Platform. Multiple AI Models.</p>
+        <span>AI Platform</span>
     </header>
 
-    <main>
-        <h2>Welcome to MultiAI Hub</h2>
-        <p>Your AI platform is coming soon.</p>
+    <main class="chat-container">
+
+        <section class="welcome">
+            <h2>Welcome to MultiAI Hub</h2>
+            <p>One platform. Multiple AI models.</p>
+        </section>
+
+        <section id="messages" class="messages">
+            <div class="ai-message">
+                Hello! Welcome to MultiAI Hub.
+                How can I help you today?
+            </div>
+        </section>
+
+        <section class="chat-controls">
+
+            <select id="model">
+                <option value="auto">Automatic AI Selection</option>
+                <option value="openrouter">OpenRouter</option>
+                <option value="nvidia">NVIDIA</option>
+            </select>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask anything..."
+                >
+
+                <button onclick="sendMessage()">
+                    Send
+                </button>
+            </div>
+
+        </section>
+
     </main>
 
     <script src="script.js"></script>
 </body>
 </html>
+
